@@ -2,6 +2,7 @@ using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
 
 namespace MazePuzzle
 {
@@ -11,6 +12,11 @@ namespace MazePuzzle
         private readonly CodeEditHistory history = new CodeEditHistory();
         private readonly Event keyboardEvent = new Event();
         private char pendingCharacter;
+        private int lastPopEnterFrame = -10;
+        private int lastSubmitEnterFrame = -10;
+        private int lastImeComposingFrame = -10;
+        private float lastSubmitEnterTime = -1f;
+        private bool suppressNextPopEnter;
 
         private EditSnapshot Snapshot() => new EditSnapshot(text, selectionStringAnchorPosition, selectionStringFocusPosition);
 
@@ -24,13 +30,45 @@ namespace MazePuzzle
         {
             history.BreakGroup();
             pendingCharacter = '\0';
+            suppressNextPopEnter = false;
             base.OnDeselect(eventData);
+        }
+
+        // InputSystem の Submit（Enter）が先行しても複数行エディタのフォーカスを解除せず改行を保証する
+        public override void OnSubmit(BaseEventData eventData)
+        {
+            eventData?.Use();
+            if (readOnly || !interactable) return;
+            if (!isFocused)
+            {
+                ActivateInputField();
+                return;
+            }
+            if (Time.frameCount - lastImeComposingFrame <= 1) return;
+            if (Time.frameCount - lastPopEnterFrame <= 1) return;
+
+            var kb = Keyboard.current;
+            bool alt = kb != null && kb.altKey.isPressed;
+            if (alt) return;
+
+            bool ctrlOrCmd = kb != null && (kb.ctrlKey.isPressed || kb.leftCommandKey.isPressed || kb.rightCommandKey.isPressed);
+            if (ctrlOrCmd)
+            {
+                MarkSubmitHandled();
+                history.BreakGroup();
+                RunRequested?.Invoke();
+                return;
+            }
+
+            if (ApplyNewline(Snapshot())) MarkSubmitHandled();
         }
 
         public override void OnUpdateSelected(BaseEventData eventData)
         {
             var module = EventSystem.current ? EventSystem.current.currentInputModule : null;
-            if (!isFocused || readOnly || !string.IsNullOrEmpty(module?.input?.compositionString))
+            bool imeComposing = !string.IsNullOrEmpty(module?.input?.compositionString);
+            if (imeComposing) lastImeComposingFrame = Time.frameCount;
+            if (!isFocused || readOnly || imeComposing)
             {
                 base.OnUpdateSelected(eventData);
                 return;
@@ -80,6 +118,22 @@ namespace MazePuzzle
                 pendingCharacter = enter ? '\n' : '\t';
             else if (toggleComment && key.keyCode != KeyCode.None)
                 pendingCharacter = '/';
+
+            if (enter || character == '\n')
+            {
+                if (suppressNextPopEnter &&
+                    (Time.frameCount - lastSubmitEnterFrame <= 2 || Time.unscaledTime - lastSubmitEnterTime < 0.08f))
+                {
+                    suppressNextPopEnter = false;
+                    return;
+                }
+                suppressNextPopEnter = false;
+                lastPopEnterFrame = Time.frameCount;
+            }
+            else
+            {
+                suppressNextPopEnter = false;
+            }
 
             if (shortcut && (key.keyCode == KeyCode.Z || key.keyCode == KeyCode.Y))
             {
@@ -132,11 +186,25 @@ namespace MazePuzzle
                 return;
             }
 
-            if (after.Text != before.Text || after.Anchor != before.Anchor || after.Focus != before.Focus)
-            {
-                Apply(after);
-                history.Record(before, after, group, Time.unscaledTime);
-            }
+            RecordChange(before, after, group);
+        }
+
+        private void MarkSubmitHandled()
+        {
+            suppressNextPopEnter = true;
+            lastSubmitEnterFrame = Time.frameCount;
+            lastSubmitEnterTime = Time.unscaledTime;
+        }
+
+        private bool ApplyNewline(EditSnapshot before) => RecordChange(before, before.Newline(), EditGroup.Atomic);
+
+        private bool RecordChange(EditSnapshot before, EditSnapshot after, EditGroup group)
+        {
+            if (after.Text == before.Text && after.Anchor == before.Anchor && after.Focus == before.Focus)
+                return false;
+            Apply(after);
+            history.Record(before, after, group, Time.unscaledTime);
+            return true;
         }
 
         protected override void Append(string input)

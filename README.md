@@ -3,13 +3,13 @@
 自律移動ユニットの「行動記録」から制御ロジックを推理し、独自ミニ言語でプログラムを復元・再実装する **プログラミングパズルゲーム** です。
 
 > **配布物（Windows 実行ファイル）**  
-> 本リポジトリのソースコードとは別に、GitHub 右側の **Releases** から `TRACE_v1.0.0.zip` をダウンロードしてすぐにプレイできます。
+> 本リポジトリのソースコードとは別に、[Releases（Latest）](https://github.com/paipuisu/TRACE/releases/latest) から最新の配布 ZIP をダウンロードしてすぐにプレイできます。
 
 ---
 
 ## 遊び方・ダウンロード（Windows）
 
-1. 本リポジトリの **Releases** ページから最新の `TRACE_v1.0.0.zip` をダウンロード
+1. [Releases（Latest）](https://github.com/paipuisu/TRACE/releases/latest) から最新の配布 ZIP をダウンロード
 2. 任意のフォルダへ解凍し、`TRACE.exe` を起動
 
 ### 動作環境

@@ -155,6 +155,52 @@ public sealed class PuzzleEditingTests
     }
 
     [UnityTest]
+    public IEnumerator SubmitEventInsertsNewlineOnceWithoutLosingEditorFocus()
+    {
+        EditorSceneManager.OpenScene("Assets/Scenes/Desktop.unity");
+        yield return new EnterPlayMode();
+        yield return CheckSubmitNewline();
+        yield return new ExitPlayMode();
+    }
+
+    private static IEnumerator CheckSubmitNewline()
+    {
+        GameFlow.ResetForTest();
+        yield return OpenPuzzle();
+
+        var puzzle = Object.FindFirstObjectByType<PuzzleView>();
+        var field = puzzle.source;
+        field.text = "goStraight";
+        field.ActivateInputField();
+        yield return WaitFor(() => field.isFocused, "the code editor to take focus");
+        field.stringPosition = field.text.Length;
+
+        // 1. PopEvent に Enter が届かず Submit だけが先に来た場合でも、フォーカス維持＋1回だけ改行する
+        var submitData = new BaseEventData(EventSystem.current);
+        ExecuteEvents.Execute(field.gameObject, submitData, ExecuteEvents.submitHandler);
+        Assert.That(submitData.used, Is.True);
+        Assert.That(field.isFocused, Is.True);
+        Assert.That(field.text, Is.EqualTo("goStraight\n"));
+
+        // 直後に遅れて届いた同じ Enter の PopEvent では二重改行しない
+        yield return null;
+        Press(field, KeyCode.Return);
+        Press(field, KeyCode.None, '\n');
+        Assert.That(field.text, Is.EqualTo("goStraight\n"));
+
+        // 2. PopEvent 側で先に Enter 処理した直後の Submit でも二重改行せずフォーカス維持
+        yield return null;
+        yield return null;
+        Press(field, KeyCode.G, 'g');
+        Press(field, KeyCode.Return);
+        Press(field, KeyCode.None, '\n');
+        Assert.That(field.text, Is.EqualTo("goStraight\ng\n"));
+        ExecuteEvents.Execute(field.gameObject, new BaseEventData(EventSystem.current), ExecuteEvents.submitHandler);
+        Assert.That(field.isFocused, Is.True);
+        Assert.That(field.text, Is.EqualTo("goStraight\ng\n"));
+    }
+
+    [UnityTest]
     public IEnumerator CommentShortcutUpdatesSelectedLinesAndRestoresTheSelectionOnUndo()
     {
         EditorSceneManager.OpenScene("Assets/Scenes/Desktop.unity");
