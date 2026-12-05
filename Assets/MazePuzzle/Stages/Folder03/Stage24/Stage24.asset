@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d58c67a317c35245ec3e4dbd05c6bb22, type: 3}
+  m_Name: Stage24
+  m_EditorClassIdentifier: MazePuzzle::MazePuzzle.PuzzleStage
+  stageId: 24
+  title: "\u4e09\u6bb5\u8ecc\u9053"
+  initialCode: goStraight
+  referenceCode: "if floor == none {\n    floor = yellow\n    turnRight\n} else if floor == yellow {\n    floor = green\n    turnLeft\n} else {\n    floor = none\n}\ngoStraight"
+  hint: "\u521d\u671f\u306e\u5370\u3068\u3001\u540c\u3058\u30de\u30b9\u3092\u518d\u8a2a\u3057\u305f\u3068\u304d\u306e\u5909\u5316\u3092\u6bd4\u3079\u308b\u3002"
+  limit: 256
+  benchmark: 8
+  targetLines: 0
+  cases:
+  - label: "\u516c\u958b 1"
+    isPublic: 1
+    layout: {fileID: 1887030583502567844, guid: 4cb6682456f458c6983b28f3c68196da, type: 3}
+  - label: "\u516c\u958b 2"
+    isPublic: 1
+    layout: {fileID: 1887030583502567844, guid: a54c15f7aecd51d8a1a8a82ec41b43d1, type: 3}
+  - label: "\u516c\u958b 3"
+    isPublic: 1
+    layout: {fileID: 1887030583502567844, guid: a84484ecbd3752a0b465c2c3459b7fce, type: 3}
+  - label: "\u672a\u516c\u958b 1"
+    isPublic: 0
+    layout: {fileID: 1887030583502567844, guid: d79ab9228858508999ceb6035c3fd406, type: 3}
+  - label: "\u672a\u516c\u958b 2"
+    isPublic: 0
+    layout: {fileID: 1887030583502567844, guid: d4db32fb983856fcafed8e7cd1ae6781, type: 3}

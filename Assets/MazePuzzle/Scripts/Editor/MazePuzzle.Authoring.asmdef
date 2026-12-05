@@ -1,0 +1,1 @@
+{ "name": "MazePuzzle.Authoring", "references": ["MazePuzzle", "UnityEngine.UI", "Unity.TextMeshPro", "Unity.InputSystem"], "includePlatforms": ["Editor"] }

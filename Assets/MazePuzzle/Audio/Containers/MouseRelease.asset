@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1233149941 &-7171675810373344138
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SE_mouse_release_01
+  m_AudioClip: {fileID: 8300000, guid: 4ead381f6d172104383060768adcf410, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-4635700192345164261
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SE_mouse_release_03
+  m_AudioClip: {fileID: 8300000, guid: b440b54ef1fbe734c9fcfe796e0da835, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-443301199986073445
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SE_mouse_release_04
+  m_AudioClip: {fileID: 8300000, guid: 3c0d2ce23846a164e8db7871a555392f, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &1333772225750153569
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SE_mouse_release_02
+  m_AudioClip: {fileID: 8300000, guid: 620f6e79cb764cb40931a3e4ff07a097, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1307931743 &6418180475301049370
+AudioRandomContainer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MouseRelease
+  m_Volume: 0
+  m_Pitch: 0
+  m_AutomaticTriggerTime: 0
+  m_LoopCount: 1
+  m_VolumeRandomizationRange: {x: 0, y: 0}
+  m_PitchRandomizationRange: {x: 0, y: 0}
+  m_AutomaticTriggerTimeRandomizationRange: {x: 0, y: 0}
+  m_LoopCountRandomizationRange: {x: 0, y: 0}
+  m_Elements:
+  - {fileID: -7171675810373344138}
+  - {fileID: 1333772225750153569}
+  - {fileID: -4635700192345164261}
+  - {fileID: -443301199986073445}
+  - {fileID: 7644416363213621627}
+  m_AvoidRepeatingLast: 1
+  m_PlaybackMode: 1
+  m_TriggerMode: 0
+  m_AutomaticTriggerMode: 1
+  m_LoopMode: 2
+  m_VolumeRandomizationEnabled: 0
+  m_PitchRandomizationEnabled: 0
+  m_AutomaticTriggerTimeRandomizationEnabled: 0
+  m_LoopCountRandomizationEnabled: 0
+--- !u!1233149941 &7644416363213621627
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SE_mouse_release_05
+  m_AudioClip: {fileID: 8300000, guid: b6032a4bf52fb4d4d84aa25a89325878, type: 3}
+  m_Volume: 0
+  m_Enabled: 1

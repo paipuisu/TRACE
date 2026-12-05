@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cff5fa4f7d2de440b1887dcc8f68f40, type: 3}
+  m_Name: MailCatalog
+  m_EditorClassIdentifier: MazePuzzle::MazePuzzle.MailCatalog
+  entries:
+  - id: mail-01
+    sender: "検証管理室"
+    receivedTime: 09:00
+    subject: "復旧業務の開始"
+    body: "本日より、検証員として自律移動ユニットの復旧を担当していただきます。\n\n先日、複数のユニットの制御プログラムが無断で書き換えられ、本来の動作が失われました。\n\n書き換え前の行動記録は残されています。記録をもとに、以前と同じ動きをするプログラムを作成してください。\n\n技術資料の一部も失われているため、復元できたものから順次送付します。"
+    attachment: TRACE_SPEC_Rev1.0.pdf
+    requiredCleared: 0
+  - id: mail-02
+    sender: "検証管理室"
+    receivedTime: 09:12
+    subject: "技術資料の追加送付"
+    body: "最初の行動モードの復旧を確認しました。\n\n旋回および壁の判定に関する資料の復元が完了しましたので、送付します。\n\n引き続き復旧作業を進めてください。"
+    attachment: TRACE_SPEC_Rev2.0.pdf
+    requiredCleared: 1
+  - id: mail-04
+    sender: "検証管理室"
+    receivedTime: "10:08"
+    subject: "整数変数に関する資料"
+    body: "行動モード08までの復旧を確認しました。\n\n数値を記憶するための機能について、技術資料を復元できました。\n\n添付の改訂版を参照してください。"
+    attachment: TRACE_SPEC_Rev3.0.pdf
+    requiredCleared: 8
+  - id: mail-06
+    sender: "検証管理室"
+    receivedTime: "10:30"
+    subject: "次の機種の復旧について"
+    body: "基本型ユニットの復旧が完了しました。\n\n次の対象は、床面センサーを搭載したユニットです。この機種は周囲の壁に加え、足元のマーカーを識別できます。\n\n対応する技術資料を送付します。"
+    attachment: TRACE_SPEC_Rev4.0.pdf
+    requiredCleared: 11
+  - id: mail-07
+    sender: "検証管理室"
+    receivedTime: "11:05"
+    subject: "複合条件に関する資料"
+    body: "複数の条件を組み合わせるための記述方法について、資料の復元が完了しました。\n\n該当箇所を追記した技術仕様書を送付します。"
+    attachment: TRACE_SPEC_Rev5.0.pdf
+    requiredCleared: 14
+  - id: mail-08
+    sender: "検証管理室"
+    receivedTime: "11:42"
+    subject: "最後の復旧対象について"
+    body: "床面センサー搭載型の復旧が完了しました。\n\n残る機種は、床にマーカーを残したり、消去したりする機能を備えています。\n\n今回の送付をもって、すべての技術資料の復元が完了しました。\n\n残りのユニットの復旧をお願いします。"
+    attachment: TRACE_SPEC_Rev6.0.pdf
+    requiredCleared: 19
+  - id: mail-09
+    sender: "検証管理室"
+    receivedTime: "13:05"
+    subject: "復旧完了の報告"
+    body: "全行動モードについて、書き換え前の行動記録との一致を確認しました。\n\nすべてのユニットが本来の動作を取り戻し、再稼働が可能となりました。\n\n以上をもって、本件の復旧作業を終了します。\n\nお疲れ様でした。"
+    attachment: ""
+    requiredCleared: 26

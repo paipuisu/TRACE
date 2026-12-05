@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d58c67a317c35245ec3e4dbd05c6bb22, type: 3}
+  m_Name: Stage08
+  m_EditorClassIdentifier: 
+  stageId: "08"
+  title: "\u53f3\u624b\u6cd5"
+  initialCode: "goStraight"
+  referenceCode: "if right != wall {\n    turnRight\n    goStraight\n} else if front != wall {\n    goStraight\n} else {\n    turnLeft\n}"
+  hint: "\u53f3\u304c\u58c1\u306e\u5730\u70b9\u3067\u3001\u524d\u306e\u7a7a\u304d\u306b\u3088\u308b\u9055\u3044\u3092\u898b\u308b\u3002"
+  limit: 256
+  benchmark: 6
+  targetLines: 4
+  cases:
+  - label: "\u516c\u958b 1"
+    isPublic: 1
+    layout: {fileID: 1887030583502567844, guid: 00963b4442df5a40bde15e8e83a38185, type: 3}
+  - label: "\u516c\u958b 2"
+    isPublic: 1
+    layout: {fileID: 1887030583502567844, guid: 0485946983cc50649ac4be9db0d240b4, type: 3}
+  - label: "\u672a\u516c\u958b 1"
+    isPublic: 0
+    layout: {fileID: 1887030583502567844, guid: 763ea181d4375c92adb8cc6a2fc07646, type: 3}
+  - label: "\u672a\u516c\u958b 2"
+    isPublic: 0
+    layout: {fileID: 1887030583502567844, guid: 22d12a5ea48251e08458753fde5d5559, type: 3}

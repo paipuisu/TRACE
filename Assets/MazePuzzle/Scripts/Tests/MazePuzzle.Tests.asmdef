@@ -1,0 +1,1 @@
+{ "name": "MazePuzzle.Tests", "references": ["MazePuzzle", "UnityEngine.UI", "Unity.TextMeshPro", "Unity.InputSystem"], "includePlatforms": ["Editor"], "optionalUnityReferences": ["TestAssemblies"] }

@@ -1,0 +1,1 @@
+{ "name": "MazePuzzle", "references": ["UnityEngine.UI", "Unity.TextMeshPro", "Unity.InputSystem"] }

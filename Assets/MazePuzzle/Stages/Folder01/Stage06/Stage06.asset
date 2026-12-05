@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d58c67a317c35245ec3e4dbd05c6bb22, type: 3}
+  m_Name: Stage06
+  m_EditorClassIdentifier: 
+  stageId: "intersection"
+  title: "\u4ea4\u5dee\u70b9"
+  initialCode: "goStraight"
+  referenceCode: "if left != wall {\n    if right != wall {\n        turnRight\n    }\n}\ngoStraight"
+  hint: "\u6a2a\u9053\u304c\u7247\u5074\u306e\u5730\u70b9\u3068\u4e21\u5074\u306e\u5730\u70b9\u3092\u6bd4\u3079\u308b\u3002"
+  limit: 256
+  benchmark: 4
+  targetLines: 0
+  cases:
+  - label: "\u516c\u958b 1"
+    isPublic: 1
+    layout: {fileID: 1887030583502567844, guid: 7b52b4eb73765ef1a1a7b78844f29dd2, type: 3}
+  - label: "\u516c\u958b 2"
+    isPublic: 1
+    layout: {fileID: 1887030583502567844, guid: 066c4001fc1a56a894499f25744b39cd, type: 3}
+  - label: "\u672a\u516c\u958b 1"
+    isPublic: 0
+    layout: {fileID: 1887030583502567844, guid: 0b030c4f5d8350c183803bc39085b80f, type: 3}
+  - label: "\u672a\u516c\u958b 2"
+    isPublic: 0
+    layout: {fileID: 1887030583502567844, guid: 4e31d9e3c1955b74826390b8df658686, type: 3}

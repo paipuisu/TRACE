@@ -1,0 +1,717 @@
+fileFormatVersion: 2
+guid: ccf712176de1a5248be975b8e75ef808
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5593798823330189680
+    second: welcome_spinner_sheet_0
+  - first:
+      213: 7499557588036351663
+    second: welcome_spinner_sheet_1
+  - first:
+      213: 4907035518856202481
+    second: welcome_spinner_sheet_2
+  - first:
+      213: -330557130002020053
+    second: welcome_spinner_sheet_3
+  - first:
+      213: -3307254289762103637
+    second: welcome_spinner_sheet_4
+  - first:
+      213: -104864170537836066
+    second: welcome_spinner_sheet_5
+  - first:
+      213: 812706531025708427
+    second: welcome_spinner_sheet_6
+  - first:
+      213: -120950112844327194
+    second: welcome_spinner_sheet_7
+  - first:
+      213: 1093137525966739607
+    second: welcome_spinner_sheet_8
+  - first:
+      213: 3607696455688810534
+    second: welcome_spinner_sheet_9
+  - first:
+      213: -7724704736471343376
+    second: welcome_spinner_sheet_10
+  - first:
+      213: 776654869125200753
+    second: welcome_spinner_sheet_11
+  - first:
+      213: -7241665505759877040
+    second: welcome_spinner_sheet_12
+  - first:
+      213: 121422367154117119
+    second: welcome_spinner_sheet_13
+  - first:
+      213: 4076409949028963106
+    second: welcome_spinner_sheet_14
+  - first:
+      213: 9196767139944879233
+    second: welcome_spinner_sheet_15
+  - first:
+      213: 3493714258522134387
+    second: welcome_spinner_sheet_16
+  - first:
+      213: -5493902898969635881
+    second: welcome_spinner_sheet_17
+  - first:
+      213: -1507814568950839365
+    second: welcome_spinner_sheet_18
+  - first:
+      213: -2844156655736675020
+    second: welcome_spinner_sheet_19
+  - first:
+      213: 6920221241266350562
+    second: welcome_spinner_sheet_20
+  - first:
+      213: 8232893645296699679
+    second: welcome_spinner_sheet_21
+  - first:
+      213: 8170079171276156804
+    second: welcome_spinner_sheet_22
+  - first:
+      213: 2708471170053922957
+    second: welcome_spinner_sheet_23
+  - first:
+      213: 1797628242274611511
+    second: welcome_spinner_sheet_24
+  - first:
+      213: -690219613913799668
+    second: welcome_spinner_sheet_25
+  - first:
+      213: 8402111634433245847
+    second: welcome_spinner_sheet_26
+  - first:
+      213: 3887402996528567784
+    second: welcome_spinner_sheet_27
+  - first:
+      213: -8238620114419005570
+    second: welcome_spinner_sheet_28
+  - first:
+      213: 8970933425430375951
+    second: welcome_spinner_sheet_29
+  - first:
+      213: -7632938450610438151
+    second: welcome_spinner_sheet_30
+  - first:
+      213: 2362583431902703883
+    second: welcome_spinner_sheet_31
+  - first:
+      213: 1129383698720549322
+    second: welcome_spinner_sheet_32
+  - first:
+      213: 4791080775798332286
+    second: welcome_spinner_sheet_33
+  - first:
+      213: -9163563581150772415
+    second: welcome_spinner_sheet_34
+  - first:
+      213: -6945384457927643196
+    second: welcome_spinner_sheet_35
+  - first:
+      213: -5609739953069207233
+    second: welcome_spinner_sheet_36
+  - first:
+      213: 6977971974630196372
+    second: welcome_spinner_sheet_37
+  - first:
+      213: 2446822368461139112
+    second: welcome_spinner_sheet_38
+  - first:
+      213: 2059241251469151687
+    second: welcome_spinner_sheet_39
+  - first:
+      213: -1078883856288607023
+    second: welcome_spinner_sheet_40
+  - first:
+      213: 3265920806789206037
+    second: welcome_spinner_sheet_41
+  - first:
+      213: 1160567013623077652
+    second: welcome_spinner_sheet_42
+  - first:
+      213: 5395031052658577106
+    second: welcome_spinner_sheet_43
+  - first:
+      213: -3411955069053466636
+    second: welcome_spinner_sheet_44
+  - first:
+      213: 2321248572182149192
+    second: welcome_spinner_sheet_45
+  - first:
+      213: -2983727176790761143
+    second: welcome_spinner_sheet_46
+  - first:
+      213: 4446909843492882172
+    second: welcome_spinner_sheet_47
+  - first:
+      213: 1416443234914797887
+    second: welcome_spinner_sheet_48
+  - first:
+      213: -553263946436002117
+    second: welcome_spinner_sheet_49
+  - first:
+      213: -5616779913589464101
+    second: welcome_spinner_sheet_50
+  - first:
+      213: 2715229202336692737
+    second: welcome_spinner_sheet_51
+  - first:
+      213: -7028256162520764833
+    second: welcome_spinner_sheet_52
+  - first:
+      213: -3603107151916233985
+    second: welcome_spinner_sheet_53
+  - first:
+      213: -3713598117442444067
+    second: welcome_spinner_sheet_54
+  - first:
+      213: -1799165669313993266
+    second: welcome_spinner_sheet_55
+  - first:
+      213: 2647654197528529579
+    second: welcome_spinner_sheet_56
+  - first:
+      213: 3409112778725205750
+    second: welcome_spinner_sheet_57
+  - first:
+      213: 4121401847904504495
+    second: welcome_spinner_sheet_58
+  - first:
+      213: 6143720007665608073
+    second: welcome_spinner_sheet_59
+  - first:
+      213: 4896278686010478094
+    second: welcome_spinner_sheet_60
+  - first:
+      213: -934415499821786907
+    second: welcome_spinner_sheet_61
+  - first:
+      213: -1316746391709860503
+    second: welcome_spinner_sheet_62
+  - first:
+      213: -2726588798679487189
+    second: welcome_spinner_sheet_63
+  - first:
+      213: -8683812751074972746
+    second: welcome_spinner_sheet_64
+  - first:
+      213: 3976495299711659388
+    second: welcome_spinner_sheet_65
+  - first:
+      213: -4076705745856105665
+    second: welcome_spinner_sheet_66
+  - first:
+      213: -5115239676992248785
+    second: welcome_spinner_sheet_67
+  - first:
+      213: -4640952324819853526
+    second: welcome_spinner_sheet_68
+  - first:
+      213: 8263895560644644650
+    second: welcome_spinner_sheet_69
+  - first:
+      213: 1429445840787510940
+    second: welcome_spinner_sheet_70
+  - first:
+      213: -9140470283495209205
+    second: welcome_spinner_sheet_71
+  - first:
+      213: 7327559036113385876
+    second: welcome_spinner_sheet_72
+  - first:
+      213: -1433640539987577719
+    second: welcome_spinner_sheet_73
+  - first:
+      213: -402414506120267445
+    second: welcome_spinner_sheet_74
+  - first:
+      213: 8833961951564838521
+    second: welcome_spinner_sheet_75
+  - first:
+      213: 8140018994797504908
+    second: welcome_spinner_sheet_76
+  - first:
+      213: -7631302713030888874
+    second: welcome_spinner_sheet_77
+  - first:
+      213: -4635614122130612502
+    second: welcome_spinner_sheet_78
+  - first:
+      213: -4887181026849014073
+    second: welcome_spinner_sheet_79
+  - first:
+      213: 5236013781981605766
+    second: welcome_spinner_sheet_80
+  - first:
+      213: -4380919419196671953
+    second: welcome_spinner_sheet_81
+  - first:
+      213: 394888302418702371
+    second: welcome_spinner_sheet_82
+  - first:
+      213: 8934377043363919348
+    second: welcome_spinner_sheet_83
+  - first:
+      213: 8576736809847390076
+    second: welcome_spinner_sheet_84
+  - first:
+      213: 837988672060081859
+    second: welcome_spinner_sheet_85
+  - first:
+      213: -4741546744551065619
+    second: welcome_spinner_sheet_86
+  - first:
+      213: -3509683414946912926
+    second: welcome_spinner_sheet_87
+  - first:
+      213: 5172923406831473311
+    second: welcome_spinner_sheet_88
+  - first:
+      213: 5308157035206233019
+    second: welcome_spinner_sheet_89
+  - first:
+      213: -3939101632715720677
+    second: welcome_spinner_sheet_90
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: welcome_spinner_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18b63e1e1441feb4ca4df3d7398eccdb
+      internalID: -1895507588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: welcome_spinner_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82f1fa5a10a574f49b2b152bd527b985
+      internalID: 1464409024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: welcome_spinner_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 288
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ce84795b4d5b0b418b4b2b6af80c74c
+      internalID: -97306099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: welcome_spinner_3
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 288
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39bb36e688c0cd44094d3329c9585ebd
+      internalID: 1484226751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: welcome_spinner_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a90d854065ee525468c4d14af4c68564
+      internalID: 736617524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: welcome_spinner_5
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e30abb7ea69964641a97dbb40b28dddd
+      internalID: -132604922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: welcome_spinner_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 418a93be3ce9ad84893cf10d39b6f03f
+      internalID: -499435986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: welcome_spinner_7
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 192
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fd810c700a41044d84538923aa0bc6a
+      internalID: 1082641954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: welcome_spinner_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce462fd5f43499b4cae663c9d64e2105
+      internalID: -165490097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: welcome_spinner_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e335bbb5342d7344e8d8c58232c4c8ae
+      internalID: -517105928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: welcome_spinner_10
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 210ccc5e4a4e48a43afe00e2773a52f9
+      internalID: 1885037920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: welcome_spinner_11
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 96
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8ed1dbb834dc0a4baf54935183ff1e1
+      internalID: 1838687789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: welcome_spinner_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a71046e03366ce4e9b9ec687c3d9835
+      internalID: 236327803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 13b31d4a027567845ab19602f4a6ef15
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":96.0,"y":96.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      welcome_spinner_0: -1895507588
+      welcome_spinner_1: 1464409024
+      welcome_spinner_10: 1885037920
+      welcome_spinner_11: 1838687789
+      welcome_spinner_12: 236327803
+      welcome_spinner_2: -97306099
+      welcome_spinner_3: 1484226751
+      welcome_spinner_4: 736617524
+      welcome_spinner_5: -132604922
+      welcome_spinner_6: -499435986
+      welcome_spinner_7: 1082641954
+      welcome_spinner_8: -165490097
+      welcome_spinner_9: -517105928
+      welcome_spinner_sheet_0: 5593798823330189680
+      welcome_spinner_sheet_1: 7499557588036351663
+      welcome_spinner_sheet_10: -7724704736471343376
+      welcome_spinner_sheet_11: 776654869125200753
+      welcome_spinner_sheet_12: -7241665505759877040
+      welcome_spinner_sheet_2: 4907035518856202481
+      welcome_spinner_sheet_3: -330557130002020053
+      welcome_spinner_sheet_4: -3307254289762103637
+      welcome_spinner_sheet_5: -104864170537836066
+      welcome_spinner_sheet_6: 812706531025708427
+      welcome_spinner_sheet_7: -120950112844327194
+      welcome_spinner_sheet_8: 1093137525966739607
+      welcome_spinner_sheet_9: 3607696455688810534
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

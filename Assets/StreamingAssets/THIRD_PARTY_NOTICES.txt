@@ -1,0 +1,188 @@
+TRACE - THIRD-PARTY ASSET NOTICES
+Updated: 2026-11-28
+
+This file identifies third-party visual and audio assets distributed with TRACE.
+The licenses below apply to their respective assets, not to TRACE as a whole.
+
+========================================================================
+1. CozetteVector
+========================================================================
+Use: English UI, code editor and font assets.
+Source: https://github.com/the-moonwitch/Cozette
+License: MIT (included below).
+
+Copyright (c) 2020, Ines <ines@moonwit.ch>
+Font copyright metadata: (c) 2020-2025 Ines <ines@moonwit.ch>
+
+========================================================================
+2. DotGothic16
+========================================================================
+Use: Japanese UI and font assets.
+Source: https://github.com/fontworks-fonts/DotGothic16
+License: SIL Open Font License, Version 1.1 (included below).
+
+Copyright 2020 The DotGothic16 Project Authors
+(https://github.com/fontworks-fonts/DotGothic16/)
+
+========================================================================
+3. Classic Cursor Pack
+========================================================================
+Creator: Its.Blubrry (Blubrry / ItsBlubrry)
+Source: https://itsblubrry.itch.io/classic-cursor-pack
+Use: retro arrow, pointing hand and animated hourglass cursors.
+Adaptation: extracted, resized and arranged as Unity sprites.
+
+License: Creator's custom asset terms. Personal and commercial use and
+edits are permitted; resale of original or edited sprites is prohibited.
+For commercial use, credit Blubrry or ItsBlubrry.
+The creator also asks commercial users to let them know about their project.
+Full terms: https://itsblubrry.itch.io/classic-cursor-pack
+
+========================================================================
+4. SVG Spinners - 6-dots-rotate
+========================================================================
+Copyright (c) Utkarsh Verma
+Repository: https://github.com/n3r4zzurr0/svg-spinners
+Icon: https://icon-sets.iconify.design/svg-spinners/6-dots-rotate/
+Use: welcome screen loading animation.
+Adaptation: rendered to PNG frames and a sprite sheet for Unity.
+License: MIT (included below).
+
+========================================================================
+5. MS Basic SoundFont v2.0.0 / FluidR3
+========================================================================
+Use: original TRACE puzzle sound effects rendered with the Celesta preset:
+  SE_sf_celesta_error_soft.wav
+  SE_sf_celesta_B_test_pass.wav
+  SE_sf_fds_reference_F_celesta.wav
+
+Source: https://github.com/Meowchestra/SoundFonts
+License: MIT
+License source: https://github.com/Meowchestra/SoundFonts/blob/main/LICENSE
+
+FluidR3 (original version): Copyright (c) 2000-2002, 2008 Frank Wen
+FluidR3Mono (mono conversion): Copyright (c) 2014-2017 Michael Cowgill
+MuseScore_General / MS Basic adaptation: Copyright (c) 2018-2026
+S. Christian Collins
+
+Upstream credits for other MS Basic instruments:
+Temple Blocks: Copyright (c) 2002 Ethan Winer
+Drumline Cymbals: Copyright (c) 2016 Michael Schorsch
+
+The SoundFont itself and FluidSynth are not distributed with the game.
+Only the rendered audio is included. The upstream MIT notice is retained
+here as a precaution for the rendered audio that contains sampled timbres.
+
+========================================================================
+6. TextMesh Pro bundled assets
+========================================================================
+Liberation Sans (default TMP font)
+Digitized data copyright (c) 2010 Google Corporation
+    with Reserved Font Arimo, Tinos and Cousine.
+Copyright (c) 2012 Red Hat, Inc.
+    with Reserved Font Name Liberation.
+License: SIL Open Font License, Version 1.1 (included below).
+Source: https://github.com/liberationfonts/liberation-fonts
+
+EmojiOne (default TMP sprite asset)
+This sample of beautiful emojis are provided by EmojiOne
+https://www.emojione.com/
+Legacy EmojiOne 2.x artwork: Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+The sprites are bundled with TextMesh Pro; the asset's accompanying
+attribution file does not specify the exact upstream version.
+They are not used as the designed game UI icons.
+
+========================================================================
+7. Optional acknowledgements - CC0 audio
+========================================================================
+Attribution is not required, but the creators are acknowledged here.
+
+Computer Chimes - Program Start.aif
+Creator: marlonnnnnn
+Source: https://freesound.org/people/marlonnnnnn/sounds/351878/
+Use: SE_pc_start.aiff (startup sound).
+License: CC0 1.0 Universal
+
+Computer Chimes - Notification.aif
+Creator: marlonnnnnn
+Source: https://freesound.org/people/marlonnnnnn/sounds/351879/
+Use: SE_mail_notification.aiff (mail notification).
+License: CC0 1.0 Universal
+
+https://creativecommons.org/publicdomain/zero/1.0/
+
+========================================================================
+8. IBM Plex Sans JP / IBM Plex Mono
+========================================================================
+Use: embedded fonts in the TRACE technical specifications and answer collections.
+Source: https://github.com/IBM/plex
+License: SIL Open Font License, Version 1.1.
+
+========================================================================
+MIT LICENSE
+========================================================================
+Applies to CozetteVector, SVG Spinners and MS Basic as identified above.
+The individual copyright notices are listed in sections 1, 4 and 5.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+========================================================================
+SIL OPEN FONT LICENSE 1.1
+========================================================================
+Applies to DotGothic16 and Liberation Sans as identified above.
+The individual copyright notices are listed in sections 2 and 6.
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This may include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.
+
+"Author" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.
+
+5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.

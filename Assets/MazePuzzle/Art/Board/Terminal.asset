@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbd92b34f2c431d45a5d8f36d739387a, type: 3}
+  m_Name: Terminal
+  m_EditorClassIdentifier: MazePuzzle::MazePuzzle.MazeTheme
+  floor: {fileID: 21300000, guid: 963823940420f984ca6755d356472c27, type: 3}
+  horizontalWall: {fileID: 21300000, guid: ffa01876ad0131a4db8dd503864f3e4f, type: 3}
+  verticalWall: {fileID: 21300000, guid: 39503ec17ae1f824e8e4629811311ffb, type: 3}
+  yellowFloorTile: {fileID: 11400000, guid: d3975e6e1b6a5aba8a71752abdd9c33e, type: 2}
+  greenFloorTile: {fileID: 11400000, guid: f3a06f7185825417b0cc4260f960fde9, type: 2}
+  player: {fileID: 7842088325695961574, guid: 8d6bcfae16ba4474e8c406e07c6b657b, type: 3}
+  goal: {fileID: 7418933400820800654, guid: 7420f4da959a5aa4cb42fe21c1b78c92, type: 3}
+  startMarker: {fileID: 6447123562084782359, guid: 45e3bc71058ea864ea6120197bf8709c, type: 3}
+  dashedMaterial: {fileID: 2100000, guid: 53ea22afd6a9eda418bdff1ec46c20c4, type: 2}
+  ground: {r: 1, g: 1, b: 1, a: 1}
+  wall: {r: 0.9411765, g: 0.9372549, b: 0.9137255, a: 1}
+  trail: {r: 0.9411765, g: 0.9372549, b: 0.9137255, a: 1}
+  matched: {r: 0.6509804, g: 0.6392157, b: 0.61960787, a: 1}
+  reference: {r: 0.60784316, g: 0.6, b: 0.5647059, a: 1}
+  error: {r: 0.9411765, g: 0.29411766, b: 0.3019608, a: 1}
+  gap: 0.08510638
+  thickness: 0.05319149
